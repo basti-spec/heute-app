@@ -1,0 +1,6 @@
+{
+  "name": "Heute",
+  "description": "Ruhige, schnelle Tagesaufgaben-App für den heutigen Tag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
